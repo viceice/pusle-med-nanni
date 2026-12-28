@@ -17,7 +17,7 @@ jobs:
           filter: blob:none
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@84e78048da61d45c37ed37e968590d26aeae1eb2 # v5.6.13
+        uses: containerbase/internal-tools/setup@8291fc95904451a85e63c728e1cd058218398901 # v5.6.18
         with:
           checkout: false
 
